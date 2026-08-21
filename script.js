@@ -26,7 +26,7 @@ document.getElementById('year').textContent = new Date().getFullYear();
 
 // ---------- Grand opening countdown: 20 August 2026 ----------
 (function(){
-  const target = new Date('2026-08-20T00:00:00');
+  const target = new Date('2026-08-27T15:00:00');
   const els = {
     days:  document.getElementById('cd-days'),
     hours: document.getElementById('cd-hours'),
