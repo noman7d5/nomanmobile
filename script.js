@@ -24,7 +24,7 @@
 // ---------- Footer year ----------
 document.getElementById('year').textContent = new Date().getFullYear();
 
-// ---------- Grand opening countdown: 20 August 2026 ----------
+// ---------- Grand opening countdown: 27 August 2026 ----------
 (function(){
   const target = new Date('2026-08-27T15:00:00');
   const els = {
